@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scrollable One Page Website</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+        background:#f5f5f5;
+    }
+
+    /* Navbar */
+    nav{
+        position:fixed;
+        top:0;
+        width:100%;
+        background:#222;
+        padding:15px 0;
+        z-index:1000;
+    }
+
+    nav ul{
+        display:flex;
+        justify-content:center;
+        list-style:none;
+        gap:30px;
+    }
+
+    nav a{
+        color:white;
+        text-decoration:none;
+        font-size:18px;
+        transition:0.3s;
+    }
+
+    nav a:hover{
+        color:#00d4ff;
+    }
+
+    /* Sections */
+    section{
+        min-height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        padding:80px 20px;
+    }
+
+    #home{
+        background:linear-gradient(135deg,#667eea,#764ba2);
+        color:white;
+    }
+
+    #about{
+        background:white;
+    }
+
+    #services{
+        background:#e8f4ff;
+    }
+
+    #portfolio{
+        background:#fff3e6;
+    }
+
+    #contact{
+        background:#222;
+        color:white;
+    }
+
+    h1{
+        font-size:3rem;
+        margin-bottom:20px;
+    }
+
+    h2{
+        font-size:2.5rem;
+        margin-bottom:20px;
+    }
+
+    p{
+        max-width:700px;
+        line-height:1.8;
+        font-size:1.1rem;
+    }
+
+    .btn{
+        margin-top:25px;
+        padding:12px 25px;
+        background:white;
+        color:#333;
+        text-decoration:none;
+        border-radius:30px;
+        font-weight:bold;
+    }
+
+    .cards{
+        display:flex;
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+        margin-top:30px;
+    }
+
+    .card{
+        background:white;
+        padding:25px;
+        width:250px;
+        border-radius:12px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    footer{
+        text-align:center;
+        padding:20px;
+        background:#111;
+        color:white;
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <h1>Welcome to My Website</h1>
+    <p>
+        A modern one-page scrollable website built with HTML and CSS.
+        Scroll down to explore different sections.
+    </p>
+    <a href="#about" class="btn">Explore</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        We create beautiful and responsive websites. This section can
+        contain information about your company, brand, or personal profile.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Modern and responsive designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Development</h3>
+            <p>Fast and scalable web solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>SEO</h3>
+            <p>Improve visibility and ranking.</p>
+        </div>
+    </div>
+</section>
+
+<section id="portfolio">
+    <h2>Portfolio</h2>
+    <p>
+        Showcase your projects, products, achievements, or case studies here.
+        Add images, videos, or galleries as needed.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        Email: hello@example.com<br>
+        Phone: +123 456 7890
+    </p>
+</section>
+
+<footer>
+    © 2026 Your Brand. All Rights Reserved.
+</footer>
+
+</body>
+</html>
